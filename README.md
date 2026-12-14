@@ -48,6 +48,18 @@ PostgreSQL, MySQL, Docker, Figma, Git, VS Code
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hychtclyff&layout=compact&langs_count=6&theme=github_dark&hide_border=true&bg_color=0D1117" height="165" alt="Top Languages" />
 </p>
 
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hychtclyff&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+</p>
+
+### Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hychtclyff/Hychtclyff/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hychtclyff/Hychtclyff/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Hychtclyff/Hychtclyff/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
 ---
 
 <sub><i>"You never finish a program, you just stop working on it."</i></sub>
