@@ -49,7 +49,7 @@ PostgreSQL, MySQL, Docker, Figma, Git, VS Code
 </p>
 
 <p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hychtclyff&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://streak-stats.demolab.com/?user=Hychtclyff&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </p>
 
 ### Contribution Graph
